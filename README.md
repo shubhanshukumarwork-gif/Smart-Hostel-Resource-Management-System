@@ -13,7 +13,7 @@ A comprehensive web-based hostel management solution designed to streamline host
 
 ## 🌐 Live Demo
 
-🔗 https://your-live-demo-link.com
+🔗 [https://your-live-demo-link.com](http://localhost:5177/)
 
 ---
 
